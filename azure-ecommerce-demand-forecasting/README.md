@@ -115,9 +115,9 @@ azure-ecommerce-demand-forecasting/
 
 ## 🔗 Related Projects
 
-- **[Azure E-Commerce Analytics Pipeline](https://github.com/shijithpulikkal/azure-ecommerce-analytics-pipeline)** — batch ETL with ADF and Synapse serverless SQL
-- **[Azure E-Commerce Streaming Pipeline](https://github.com/shijithpulikkal/azure-ecommerce-streaming-pipeline)** — real-time ingestion with Event Hubs and Stream Analytics
-- **[Azure E-Commerce Dimensional Warehouse](https://github.com/shijithpulikkal/azure-ecommerce-dimensional-warehouse)** — star schema data modeling on Azure SQL Database
+- **[Azure E-Commerce Analytics Pipeline](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-analytics-pipeline)** — batch ETL with ADF and Synapse serverless SQL
+- **[Azure E-Commerce Streaming Pipeline](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-streaming-pipeline)** — real-time ingestion with Event Hubs and Stream Analytics
+- **[Azure E-Commerce Dimensional Warehouse](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-dimensional-warehouse)** — star schema data modeling on Azure SQL Database
 
 ---
 

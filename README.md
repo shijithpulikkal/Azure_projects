@@ -68,11 +68,11 @@ Rather than five unrelated exercises, these projects are designed to read as one
 
 ## 🔗 Live Repos
 
-- [azure-ecommerce-analytics-pipeline](https://github.com/shijithpulikkal/azure-ecommerce-analytics-pipeline)
-- [azure-ecommerce-streaming-pipeline](https://github.com/shijithpulikkal/azure-ecommerce-streaming-pipeline)
-- [azure-ecommerce-dimensional-warehouse](https://github.com/shijithpulikkal/azure-ecommerce-dimensional-warehouse)
-- [azure-ecommerce-demand-forecasting](https://github.com/shijithpulikkal/azure-ecommerce-demand-forecasting)
-- [azure-ecommerce-data-governance](https://github.com/shijithpulikkal/azure-ecommerce-data-governance)
+- [azure-ecommerce-analytics-pipeline](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-analytics-pipeline)
+- [azure-ecommerce-streaming-pipeline](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-streaming-pipeline)
+- [azure-ecommerce-dimensional-warehouse](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-dimensional-warehouse)
+- [azure-ecommerce-demand-forecasting](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-demand-forecasting)
+- [azure-ecommerce-data-governance](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-data-governance)
 
 ---
 

@@ -46,7 +46,7 @@ Raw CSVs → ADLS Gen2 (raw/) → Azure Data Factory (Copy + Data Flow) → ADLS
 - There's a measurable relationship between delivery time and review score: orders delivered in under **[X] days** average a **[Y]-star** rating, compared to **[Z]-star** for late deliveries.
 - **[X]%** of orders originate from **[state/region]**, showing strong geographic concentration.
 
-*(Full analysis with charts: [`notebooks/Synapse_EDA_Notebook.ipynb`](./notebooks/Synapse_EDA_Notebook.ipynb))*
+*(Full analysis with charts: [`notebooks/eda_ecommerce.ipynb`](./notebooks/eda_ecommerce.ipynb))*
 
 ---
 

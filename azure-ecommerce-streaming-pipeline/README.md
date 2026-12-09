@@ -100,7 +100,7 @@ azure-ecommerce-streaming-pipeline/
 
 ## 🔗 Related Project
 
-This pairs with my batch pipeline project: **[Azure E-Commerce Analytics Pipeline](https://github.com/shijithpulikkal/azure-ecommerce-analytics-pipeline)** — same dataset domain, demonstrating the batch side (ADF, Synapse, EDA) of the same problem space.
+This pairs with my batch pipeline project: **[Azure E-Commerce Analytics Pipeline](https://github.com/shijithpulikkal/Azure_projects/tree/main/azure-ecommerce-analytics-pipeline)** — same dataset domain, demonstrating the batch side (ADF, Synapse, EDA) of the same problem space.
 
 ---
 
